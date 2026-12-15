@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PraRoz - Web Design Course</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #071323;
+            color: white;
+        }
+
+        .page {
+            min-height: 100vh;
+            background:
+                linear-gradient(rgba(0,0,0,0.55),
+                rgba(0,0,0,0.55)),
+                linear-gradient(120deg, #071323, #28445b, #b96b3e);
+        }
+
+        /* Navigation bar */
+
+        .navbar {
+            width: 92%;
+            margin: auto;
+            height: 90px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            color: #ff7200;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .menu {
+            display: flex;
+            gap: 30px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .menu a:hover {
+            color: #ff7200;
+        }
+
+        /* Search bar */
+
+        .search {
+            display: flex;
+        }
+
+        .search input {
+            padding: 10px;
+            width: 140px;
+            background: transparent;
+            border: 1px solid #ff7200;
+            color: white;
+        }
+
+        .search button {
+            background: #ff7200;
+            border: none;
+            padding: 10px;
+            color: white;
+            cursor: pointer;
+        }
+
+        /* Main content */
+
+        .content {
+            width: 92%;
+            margin: auto;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .text {
+            max-width: 600px;
+        }
+
+        .text h1 {
+            font-family: Georgia, serif;
+            font-size: 50px;
+            line-height: 1.2;
+        }
+
+        .text span {
+            color: #ff7200;
+        }
+
+        .text p {
+            font-size: 15px;
+            line-height: 1.7;
+            margin-top: 15px;
+            margin-bottom: 25px;
+        }
+
+        .join {
+            background: #ff7200;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        .join:hover {
+            background: white;
+            color: #ff7200;
+        }
+
+        /* Login form */
+
+        .form {
+            width: 300px;
+            background: rgba(0,0,0,0.85);
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .form h2 {
+            background: white;
+            color: #a76a19;
+            text-align: center;
+            padding: 10px;
+            border-radius: 6px;
+            margin-bottom: 25px;
+        }
+
+        .form input {
+            width: 100%;
+            padding: 12px 5px;
+            margin-bottom: 20px;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid #ff7200;
+            color: white;
+            outline: none;
+        }
+
+        .form input::placeholder {
+            color: white;
+        }
+
+        .login {
+            width: 100%;
+            padding: 12px;
+            background: #ff7200;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        .form p {
+            text-align: center;
+            margin-top: 18px;
+            font-size: 14px;
+        }
+
+        .form a {
+            color: #ff7200;
+            text-decoration: none;
+        }
+
+        .social {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .icons {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            margin-top: 12px;
+        }
+
+        .icons a {
+            background: white;
+            color: black;
+            width: 27px;
+            height: 27px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        /* Mobile responsiveness */
+
+        @media (max-width: 700px) {
+
+            .navbar {
+                height: auto;
+                padding: 20px 0;
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+
+            .menu {
+                width: 100%;
+                justify-content: space-between;
+                gap: 10px;
+            }
+
+            .menu a {
+                font-size: 10px;
+            }
+
+            .content {
+                flex-direction: column;
+                padding: 50px 0;
+                text-align: center;
+            }
+
+            .text h1 {
+                font-size: 38px;
+            }
+
+            .form {
+                width: 100%;
+                max-width: 320px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="page">
+
+    <!-- Navigation -->
+    <div class="navbar">
+
+        <h2 class="logo">PraRoz.</h2>
+
+        <div class="menu">
+            <a href="#">HOME</a>
+            <a href="#">ABOUT</a>
+            <a href="#">SERVICE</a>
+            <a href="#">DESIGN</a>
+            <a href="#">CONTACT</a>
+        </div>
+
+        <div class="search">
+            <input type="text" placeholder="Type to Search">
+            <button>Search</button>
+        </div>
+
+    </div>
+
+
+    <!-- Main section -->
+    <div class="content">
+
+        <!-- Left content -->
+        <div class="text">
+
+            <h1>
+                Web Design &<br>
+                <span>Development</span><br>
+                Course
+            </h1>
+
+            <p>
+                Web Design is a specialisation of the design stream.
+                They also use HTML, CSS, WYSIWYG editing software,
+                mark-up validators, etc., to create design elements.
+            </p>
+
+            <button class="join">JOIN US</button>
+
+        </div>
+
+
+        <!-- Login form -->
+        <div class="form">
+
+            <h2>Login Here</h2>
+
+            <form>
+
+                <input type="email"
+                       placeholder="Enter Email Here"
+                       required>
+
+                <input type="password"
+                       placeholder="Enter Password Here"
+                       required>
+
+                <button class="login" type="submit">
+                    Login
+                </button>
+
+            </form>
+
+            <p>
+                Don't have an account?<br>
+                <a href="#">Sign up here</a>
+            </p>
+
+            <div class="social">
+
+                <p>Log in with</p>
+
+                <div class="icons">
+                    <a href="#">f</a>
+                    <a href="#">◎</a>
+                    <a href="#">♥</a>
+                    <a href="#">G</a>
+                    <a href="#">S</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
